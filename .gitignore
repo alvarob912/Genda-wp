@@ -1,0 +1,55 @@
+# ===========================
+# 🧠 IGNORAR CORE DE WORDPRESS
+# ===========================
+wp-admin/
+wp-includes/
+wp-*.php
+index.php
+license.txt
+readme.html
+xmlrpc.php
+
+# ===========================
+# ⚙️ ARCHIVOS DE CONFIGURACIÓN Y SENSIBLES
+# ===========================
+wp-config.php
+local-xdebuginfo.php
+.htaccess
+
+# ===========================
+# 🧰 ARCHIVOS TEMPORALES O DE SISTEMA
+# ===========================
+*.log
+*.tmp
+*.swp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ===========================
+# 📦 DEPENDENCIAS Y CACHES
+# ===========================
+node_modules/
+vendor/
+.cache/
+.idea/
+.vscode/
+.env
+
+# ===========================
+# 🎨 CONTENIDO PERSONALIZADO (EXCEPCIONES)
+# ===========================
+# PERMITIR SOLO TU TEMA O PLUGIN
+!wp-content/
+wp-content/*
+!wp-content/themes/
+wp-content/themes/*
+!wp-content/themes/tutema-personal/
+!wp-content/plugins/
+wp-content/plugins/*
+!wp-content/plugins/tuplugin-personal/
+
+# ===========================
+# 🖼️ OPCIONAL: IGNORAR UPLOADS
+# ===========================
+wp-content/uploads/
