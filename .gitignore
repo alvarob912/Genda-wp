@@ -1,55 +1,31 @@
-# ===========================
-# 🧠 IGNORAR CORE DE WORDPRESS
-# ===========================
+# Archivos del core que no se deben versionar
 wp-admin/
 wp-includes/
-wp-*.php
-index.php
-license.txt
-readme.html
-xmlrpc.php
 
-# ===========================
-# ⚙️ ARCHIVOS DE CONFIGURACIÓN Y SENSIBLES
-# ===========================
+# Archivos sensibles
 wp-config.php
 local-xdebuginfo.php
 .htaccess
 
-# ===========================
-# 🧰 ARCHIVOS TEMPORALES O DE SISTEMA
-# ===========================
+# Archivos subidos (imágenes, etc.)
+wp-content/uploads/
+
+# Caché, logs, backups
+wp-content/cache/
 *.log
-*.tmp
-*.swp
-*.bak
+*.zip
+*.tar
+*.gz
+*.sql
+
+# Archivos del sistema
 .DS_Store
 Thumbs.db
+*.bak
+*.swp
 
-# ===========================
-# 📦 DEPENDENCIAS Y CACHES
-# ===========================
-node_modules/
-vendor/
-.cache/
-.idea/
-.vscode/
-.env
-
-# ===========================
-# 🎨 CONTENIDO PERSONALIZADO (EXCEPCIONES)
-# ===========================
-# PERMITIR SOLO TU TEMA O PLUGIN
+# Mantener wp-content/themes y plugins personalizados
 !wp-content/
 wp-content/*
 !wp-content/themes/
-wp-content/themes/*
-!wp-content/themes/tutema-personal/
 !wp-content/plugins/
-wp-content/plugins/*
-!wp-content/plugins/tuplugin-personal/
-
-# ===========================
-# 🖼️ OPCIONAL: IGNORAR UPLOADS
-# ===========================
-wp-content/uploads/
