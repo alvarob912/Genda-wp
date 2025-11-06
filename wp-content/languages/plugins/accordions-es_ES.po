@@ -1,0 +1,227 @@
+# Translation of Plugins - Accordion &#8211; AI FAQ, Accordion, Tabs, Image Accordion, Product FAQ, FAQ Builder, FAQ Grid - Development (trunk) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Accordion &#8211; AI FAQ, Accordion, Tabs, Image Accordion, Product FAQ, FAQ Builder, FAQ Grid - Development (trunk) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-04-12 19:13:32+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Accordion &#8211; AI FAQ, Accordion, Tabs, Image Accordion, Product FAQ, FAQ Builder, FAQ Grid - Development (trunk)\n"
+
+#: accordions.php:221
+msgid "Buy Premium!"
+msgstr "¡Comprar Premium!"
+
+#: includes/class-post-meta-accordions.php:52 includes/functions.php:618
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: includes/class-post-types.php:64 includes/class-post-types.php:65
+#: includes/class-widget-accordions.php:12
+#: includes/class-widget-accordions.php:30
+msgid "Accordions"
+msgstr "Accordions"
+
+#: includes/class-post-meta-accordions.php:77 build/index.js:16051
+#: build/index.js:27551 build/index.js:15906 build/index.js:26593
+msgid "Style"
+msgstr "Estilo"
+
+#: includes/class-post-meta-accordions-hook.php:402
+#: includes/class-post-meta-accordions.php:98
+msgid "Content"
+msgstr "Contenido"
+
+#: includes/class-post-meta-accordions-hook.php:363
+#: includes/class-post-meta-accordions-hook.php:461
+msgid "Collapsible"
+msgstr "Plegable"
+
+#: includes/class-post-meta-accordions-hook.php:369
+#: includes/class-post-meta-accordions-hook.php:467
+#: includes/class-post-meta-accordions-hook.php:1138
+#: includes/class-post-meta-accordions-hook.php:1151
+#: includes/class-post-meta-accordions-hook.php:1165
+msgid "True"
+msgstr "True"
+
+#: includes/class-post-meta-accordions-hook.php:412
+#: includes/class-post-meta-accordions-hook.php:477
+msgid "Activate event"
+msgstr "Activar evento"
+
+#: includes/class-post-meta-accordions-hook.php:499
+#: includes/class-post-meta-accordions-hook.php:689
+#: includes/class-post-meta-accordions-hook.php:1004 build/index.js:37370
+#: build/index.js:37625 build/index.js:40356 build/index.js:40503
+#: build/index.js:45517 build/index.js:38244 build/index.js:38606
+#: build/index.js:41993 build/index.js:42234 build/index.js:48519
+msgid "Left"
+msgstr "Izquierda"
+
+#: includes/class-post-meta-accordions-hook.php:500
+#: includes/class-post-meta-accordions-hook.php:690
+#: includes/class-post-meta-accordions-hook.php:1005 build/index.js:37373
+#: build/index.js:37628 build/index.js:40359 build/index.js:40506
+#: build/index.js:45520 build/index.js:38245 build/index.js:38607
+#: build/index.js:41994 build/index.js:42235 build/index.js:48520
+msgid "Right"
+msgstr "Derecha"
+
+#: includes/class-settings-tabs.php:357 includes/class-settings-tabs.php:419
+#: build/index.js:12336 build/index.js:12972 build/index.js:13364
+#: build/index.js:13907 build/index.js:14181 build/index.js:15202
+#: build/index.js:16057 build/index.js:17601 build/index.js:17760
+#: build/index.js:18054 build/index.js:18199 build/index.js:18809
+#: build/index.js:18931 build/index.js:19081 build/index.js:19243
+#: build/index.js:23848 build/index.js:26235 build/index.js:27557
+#: build/index.js:27947 build/index.js:30445 build/index.js:30717
+#: build/index.js:31454 build/index.js:31785 build/index.js:31907
+#: build/index.js:12304 build/index.js:12995 build/index.js:13390
+#: build/index.js:13874 build/index.js:14111 build/index.js:15186
+#: build/index.js:15911 build/index.js:16971 build/index.js:17080
+#: build/index.js:17320 build/index.js:17420 build/index.js:19520
+#: build/index.js:19619 build/index.js:19725 build/index.js:19837
+#: build/index.js:23512 build/index.js:25448 build/index.js:26598
+#: build/index.js:27014 build/index.js:29976 build/index.js:30178
+#: build/index.js:30820 build/index.js:31089 build/index.js:31188
+msgid "Clear"
+msgstr "Borrar"
+
+#: includes/class-settings-tabs.php:493 includes/class-settings-tabs.php:682
+#: build/index.js:11115 build/index.js:11861 build/index.js:14699
+#: build/index.js:18414 build/index.js:20372 build/index.js:20581
+#: build/index.js:28371 build/index.js:11221 build/index.js:11848
+#: build/index.js:14714 build/index.js:19201 build/index.js:20714
+#: build/index.js:20863 build/index.js:27545
+msgid "Add"
+msgstr "Añadir"
+
+#. Author URI of the plugin
+#: accordions.php
+msgid "http://pickplugins.com"
+msgstr "http://pickplugins.com"
+
+#: includes/class-post-meta-accordions-hook.php:1006
+msgid "Center"
+msgstr "Centrar"
+
+#: includes/class-post-meta-accordions-hook.php:403 build/index.js:12731
+#: build/index.js:12807
+msgid "Fill"
+msgstr "Rellenar"
+
+#: includes/class-post-meta-accordions-hook.php:370
+#: includes/class-post-meta-accordions-hook.php:468
+#: includes/class-post-meta-accordions-hook.php:1139
+#: includes/class-post-meta-accordions-hook.php:1152
+#: includes/class-post-meta-accordions-hook.php:1166
+msgid "False"
+msgstr "False"
+
+#: includes/class-post-meta-accordions-hook.php:1112
+msgid "Header"
+msgstr "Cabecera"
+
+#: includes/class-post-meta-accordions-hook.php:418
+#: includes/class-post-meta-accordions-hook.php:483 build/index.js:36722
+#: build/index.js:44738 build/index.js:37315 build/index.js:47315
+msgid "Click"
+msgstr "Al hacer clic"
+
+#: includes/class-post-meta-accordions-hook.php:419
+#: includes/class-post-meta-accordions-hook.php:484
+msgid "Mouseover"
+msgstr "Al poner el cursor encima"
+
+#. Author of the plugin
+#: accordions.php
+msgid "PickPlugins"
+msgstr "PickPlugins"
+
+#: includes/class-post-meta-accordions-hook.php:1331
+#: includes/class-settings-hook.php:292
+msgid "Submit reviews"
+msgstr "Enviar reseñas"
+
+#. Description of the plugin
+#: accordions.php
+msgid "Fully responsive and mobile ready accordion grid for wordpress."
+msgstr "Cuadrícula de acordeones totalmente adaptable y preparada para móviles para WordPress."
+
+#: includes/class-post-meta-accordions-hook.php:1286
+#: includes/class-settings-hook.php:251
+msgid "Documentation"
+msgstr "Documentación"
+
+#: includes/class-post-meta-accordions-hook.php:356
+#: includes/class-post-meta-accordions.php:68
+msgid "Accordion options"
+msgstr "Opciones del acordeón"
+
+#: includes/class-post-meta-accordions-hook.php:453
+#: includes/class-post-meta-accordions.php:85
+msgid "Tabs options"
+msgstr "Opciones de las pestañas"
+
+#: includes/class-post-meta-accordions-hook.php:998
+msgid "Text align"
+msgstr "Alineación del texto"
+
+#: includes/class-post-meta-accordions-hook.php:628
+#: includes/class-post-meta-accordions-hook.php:728
+#: includes/class-post-meta-accordions-hook.php:905
+#: includes/class-post-meta-accordions-hook.php:984
+msgid "Background color"
+msgstr "Color del fondo"
+
+#: includes/class-post-meta-accordions-hook.php:1018
+msgid "Background image"
+msgstr "Imagen de fondo"
+
+#: includes/class-post-meta-accordions-hook.php:742
+msgid "Active background color"
+msgstr "Color de fondo activo"
+
+#: includes/class-post-meta-accordions-hook.php:1113
+msgid "Accordion header."
+msgstr "Cabecera del acordeón."
+
+#: includes/class-post-meta-accordions-hook.php:65
+msgid "Accordion shortcode"
+msgstr "Shortcode del acordeón"
+
+#: includes/class-post-meta-accordions-hook.php:1244
+msgid "Custom CSS"
+msgstr "CSS personalizado"
+
+#: includes/class-post-meta-accordions-hook.php:148
+msgid "Tabs shortcodes"
+msgstr "Shortcodes de pestañas"
+
+#: includes/class-settings-hook.php:1026
+msgid "Accordion content font size"
+msgstr "Tamaño de la fuente del contenido del acordeón"
+
+#: includes/class-settings-hook.php:984
+msgid "Accordion header font size"
+msgstr "Tamaño de la fuente de la cabecera del acordeón"
+
+#: includes/class-settings-hook.php:1054
+msgid "Accordion container background color"
+msgstr "Color del fondo del contenido del acordeón"
+
+#: includes/class-settings-hook.php:1019
+msgid "Accordion content text color"
+msgstr "Color de la fuente del contenido del acordeón"
+
+#: includes/class-settings-hook.php:972
+msgid "Accordion header text color"
+msgstr "Color de la fuente de la cabecera del acordeón"
+
+#: includes/menu/settings.php:28
+msgid "Help & support"
+msgstr "Ayuda y soporte"

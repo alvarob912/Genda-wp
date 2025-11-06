@@ -1,31 +1,49 @@
-# Archivos del core que no se deben versionar
+# ==========================
+# ⚙️ WordPress Core (no subir)
+# ==========================
 wp-admin/
 wp-includes/
 
-# Archivos sensibles
+# ==========================
+# ⚠️ Archivos sensibles
+# ==========================
 wp-config.php
 local-xdebuginfo.php
-.htaccess
+.env
+.env.local
 
-# Archivos subidos (imágenes, etc.)
+# ==========================
+# 🧩 Plugins y temas
+# ==========================
+# Ignora todos los plugins excepto los propios
+wp-content/plugins/*
+!wp-content/plugins/tu-plugin-personal/
+
+# Ignora todos los temas excepto el tuyo
+wp-content/themes/*
+!wp-content/themes/genda/   # <- cambia "genda" por el nombre de tu tema
+
+# ==========================
+# 🖼️ Archivos pesados
+# ==========================
 wp-content/uploads/
-
-# Caché, logs, backups
 wp-content/cache/
-*.log
-*.zip
-*.tar
-*.gz
-*.sql
+wp-content/upgrade/
+wp-content/backups/
 
-# Archivos del sistema
+# ==========================
+# 🧠 Archivos del sistema / IDE
+# ==========================
+*.log
+*.swp
 .DS_Store
 Thumbs.db
-*.bak
-*.swp
+.vscode/
+.idea/
+logs/
 
-# Mantener wp-content/themes y plugins personalizados
-!wp-content/
-wp-content/*
-!wp-content/themes/
-!wp-content/plugins/
+# ==========================
+# 🧰 Dependencias externas
+# ==========================
+node_modules/
+vendor/

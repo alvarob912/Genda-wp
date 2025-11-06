@@ -1,0 +1,162 @@
+# Translation of Plugins - Advanced Sidebar Menu - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Advanced Sidebar Menu - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-10-05 12:38:03+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.0-alpha.9\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Advanced Sidebar Menu - Stable (latest release)\n"
+
+#: src/Notice.php:177 js/dist/admin.js:477
+msgid "Go PRO"
+msgstr "Hazte PRO"
+
+#: src/Widget/Page.php:55 js/dist/admin.js:583 js/dist/admin.js:1172
+msgid "Advanced Sidebar - Pages"
+msgstr "Advanced Sidebar - Páginas"
+
+#: src/Widget/Category.php:59 js/dist/admin.js:589 js/dist/admin.js:922
+msgid "Advanced Sidebar - Categories"
+msgstr "Advanced Sidebar - Categorías"
+
+#: src/Notice.php:162
+msgid "PRO version widget options"
+msgstr "Opciones del widget de la versión PRO"
+
+#: src/Widget/Category.php:172 src/Widget/Page.php:181 js/dist/admin.js:370
+msgid "- All -"
+msgstr "- Todo -"
+
+#. translators: {select html input}, {Selected post type plural label}
+#. translators: {select html input}, {post type plural label}
+#: src/Widget/Category.php:187 src/Widget/Page.php:195 js/dist/admin.js:362
+msgid "Display %1$s levels of child %2$s"
+msgstr "Mostrar %1$s niveles de %2$s secundario"
+
+#. translators: Selected taxonomy single label
+#: src/Widget/Category.php:140
+msgid "Display the highest level parent %s"
+msgstr "Mostrar el %s principal de nivel más alto"
+
+#. translators: Selected taxonomy single label
+#: src/Widget/Category.php:227 js/dist/admin.js:804
+msgid "Display each single post's %s"
+msgstr "Muestra las %s de cada entrada"
+
+#. translators: Selected taxonomy plural label
+#: src/Widget/Category.php:217 js/dist/admin.js:795
+msgid "Display %s on single posts"
+msgstr "Mostrar %s en entradas individuales"
+
+#: src/Notice.php:192
+msgid "Accordion menus."
+msgstr "Menús de acordeón."
+
+#: src/Notice.php:129
+msgid "Preview"
+msgstr "Vista previa"
+
+#: src/Notice.php:191
+msgid "Styling options including borders, bullets, colors, backgrounds, font size and weight."
+msgstr "Opciones de estilo que incluyen bordes, viñetas, colores, fondos, tamaño y peso de fuente."
+
+#: src/Notice.php:121 js/dist/admin.js:490
+msgid "Upgrade"
+msgstr "Actualizar"
+
+#: src/Notice.php:195
+msgid "Priority support with access to members only support area."
+msgstr "Soporte prioritario con acceso a la zona de soporte solo para miembros."
+
+#. translators: Link to PRO plugin {%1$s}[<a
+#. href="https://onpointplugins.com/product/advanced-sidebar-menu-pro/">]{%2$s}[</a>]
+#: src/Notice.php:69
+msgctxt "{<a>}{</a>}"
+msgid "Advanced Sidebar Menu requires %1$sAdvanced Sidebar Menu PRO%2$s version %3$s+. Please update or deactivate the PRO version."
+msgstr "Advanced Sidebar Menu necesita %1$sAdvanced Sidebar Menu PRO%2$s versión %3$s+. Por favor, actualiza o desactiva la versión PRO."
+
+#: src/Notice.php:100 js/dist/admin.js:482
+msgid "Advanced Sidebar Menu PRO"
+msgstr "Advanced Sidebar Menu PRO"
+
+#: src/Core.php:64
+msgid "widget documentation"
+msgstr "documentación del widget"
+
+#. Author of the plugin
+msgid "OnPoint Plugins"
+msgstr "OnPoint Plugins"
+
+#. Author URI of the plugin
+msgid "https://onpointplugins.com"
+msgstr "https://onpointplugins.com"
+
+#. Plugin URI of the plugin
+msgid "https://onpointplugins.com/advanced-sidebar-menu/"
+msgstr "https://onpointplugins.com/advanced-sidebar-menu/"
+
+#: src/Notice.php:193
+msgid "Support for custom navigation menus from Appearance -> Menus."
+msgstr "Compatibilidad con menús de navegación personalizados."
+
+#. translators: Selected post type single label
+#. translators: Selected taxonomy single label
+#: src/Widget/Page.php:139 js/dist/admin.js:308
+msgid "Display highest level parent %s"
+msgstr "Mostrar el %s principal de nivel más alto"
+
+#: src/Widget/Category.php:118
+msgid "In a new widget"
+msgstr "En un nuevo widget"
+
+#: src/Widget/Category.php:119
+msgid "In another list in the same widget"
+msgstr "En otra lista en el mismo widget"
+
+#. translators: Selected taxonomy single label
+#. translators: Selected post type single label
+#: src/Widget/Category.php:149 src/Widget/Page.php:150 js/dist/admin.js:310
+msgid "Display menu when there is only the parent %s"
+msgstr "Mostrar el menú cuando solo está la %s padre"
+
+#. Description of the plugin
+msgid "Creates dynamic menus based on parent/child relationship of your pages or categories."
+msgstr "Crea menús dinámicos basados en la relación padre/hijo de sus páginas o categorías."
+
+#: src/Widget/Page.php:221 js/dist/admin.js:1056
+msgid "Order by"
+msgstr "Ordenar por"
+
+#. translators: Selected taxonomy plural label
+#. translators: Selected post type plural label
+#: src/Widget/Category.php:273 src/Widget/Page.php:255 js/dist/admin.js:422
+msgid "%s to exclude (ids, comma separated)"
+msgstr "%s para excluir (ids, separados por comas)"
+
+#. Plugin Name of the plugin
+msgid "Advanced Sidebar Menu"
+msgstr "Advanced Sidebar Menu"
+
+#. translators: Selected taxonomy plural label
+#. translators: Selected post type plural label
+#: src/Widget/Category.php:158 src/Widget/Page.php:160 js/dist/admin.js:312
+msgid "Always display child %s"
+msgstr "Mostrar siempre las %s hijo"
+
+#: src/Widget/Page.php:48
+msgid "Creates a menu of all the pages using the parent/child relationship"
+msgstr "Crea un menú de todas las páginas utilizando la relación hijo/padre"
+
+#: src/Widget/Category.php:305 src/Widget/Page.php:116 src/Widget/Page.php:286
+#: js/dist/admin.js:779 js/dist/admin.js:1036
+msgid "Title"
+msgstr "Título"
+
+#: src/Blocks/Categories.php:25 src/Blocks/Pages.php:25
+#: src/Widget/Category.php:52
+msgid "Creates a menu of all the categories using the parent/child relationship"
+msgstr "Crea un menú de todas las categorías utilizando la relación hijo/padre"
